@@ -31,17 +31,29 @@ The goal of this project is to:
 ## 🏗️ System Architecture
 
 User Input Text
+
 ↓
+
 Text Preprocessing
+
 ↓
+
 Logistic Regression Model (Primary Risk)
+
 ↓
+
 Emotional Intensity Scoring
+
 ↓
+
 Topic Sensitivity Detection
+
 ↓
+
 Weighted Risk Aggregation
+
 ↓
+
 Final Risk Score (0--1)
 
 ------------------------------------------------------------------------
